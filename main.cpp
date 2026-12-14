@@ -20,7 +20,7 @@ int main(int argc, char* argv[]) {
     }
 
     if (age < 0) {
-        std::cerr << "Vecums nevar but negativs.\n";
+        std::cerr << "Vecums nevar but negativa lieluma.\n";
         return 1;
     }
 
