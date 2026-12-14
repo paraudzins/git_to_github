@@ -8,26 +8,26 @@ SRC      = main.cpp
 all: $(TARGET)
 
 $(TARGET): $(SRC)
-    $(CXX) $(CXXFLAGS) $(SRC) -o $(TARGET)
+	$(CXX) $(CXXFLAGS) $(SRC) -o $(TARGET)
 
 run: $(TARGET)
-    .\$(TARGET)
+	.\$(TARGET)
 
 test: $(TARGET)
-    @echo --- Running automated tests ---
-    .\$(TARGET) 20
-    .\$(TARGET) 15
-    echo 18 | .\$(TARGET)
+	@echo --- Running automated tests ---
+	.\$(TARGET) 20
+	.\$(TARGET) 15
+	echo 18 | .\$(TARGET)
 
 clean:
-    if exist $(TARGET) del /f /q $(TARGET)
+	if exist $(TARGET) del /f /q $(TARGET)
 
 rebuild: clean all
 
 help:
-    @echo Available commands:
-    @echo   make          - Compile $(SRC) into $(TARGET)
-    @echo   make run      - Build (if needed) and run
-    @echo   make test     - Run automated tests
-    @echo   make clean    - Delete compiled binary
-    @echo   make rebuild  - Clean and compile from scratch
+	@echo Available commands:
+	@echo   make          - Compile $(SRC) into $(TARGET)
+	@echo   make run      - Build (if needed) and run
+	@echo   make test     - Run automated tests
+	@echo   make clean    - Delete compiled binary
+	@echo   make rebuild  - Clean and compile from scratch
